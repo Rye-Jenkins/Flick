@@ -9,5 +9,5 @@ Release builds bundle these programs in Flick.app/Contents/Resources/bin:
   LAME 4.1 (https://lame.sourceforge.io), GNU LGPL v2 or later
     source: https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz
 
-They are built unmodified by scripts/build-ffmpeg.sh in https://github.com/On-A-Scale-of-1-to-10/Flick,
+They are built unmodified by scripts/build-ffmpeg.sh in https://github.com/Rye-Jenkins/Flick,
 which lists the exact configure options. Their licences are at https://www.gnu.org/licenses/.

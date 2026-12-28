@@ -1,9 +1,9 @@
 #!/bin/bash
 # Installs or updates Flick from the latest GitHub release into /Applications.
-#   curl -fsSL https://raw.githubusercontent.com/On-A-Scale-of-1-to-10/Flick/main/scripts/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Rye-Jenkins/Flick/main/scripts/install.sh | bash
 set -euo pipefail
 
-REPO="On-A-Scale-of-1-to-10/Flick"
+REPO="Rye-Jenkins/Flick"
 url=$(curl -fsSL "https://api.github.com/repos/$REPO/releases/latest" \
     | grep -o '"browser_download_url": *"[^"]*\.zip"' | head -1 | cut -d'"' -f4)
 [ -n "$url" ] || { echo "No Flick release found on GitHub." >&2; exit 1; }

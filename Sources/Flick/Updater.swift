@@ -2,7 +2,7 @@ import AppKit
 
 /// Checks GitHub Releases for a newer version and offers the download page. Never installs anything (SPEC §1).
 enum Updater {
-    static let repo = "On-A-Scale-of-1-to-10/Flick"
+    static let repo = "Rye-Jenkins/Flick"
 
     /// `quiet`: say nothing when up to date or offline (the daily background check).
     static func check(quiet: Bool) {

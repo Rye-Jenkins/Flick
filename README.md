@@ -7,10 +7,10 @@ Apple Silicon · macOS 14+ · GPL-3.0 · design decisions in [SPEC.md](SPEC.md)
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/On-A-Scale-of-1-to-10/Flick/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rye-Jenkins/Flick/main/scripts/install.sh | bash
 ```
 
-Or download the zip from [Releases](https://github.com/On-A-Scale-of-1-to-10/Flick/releases), move Flick.app to Applications and open it. Flick isn't notarized, so the first time macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway**.
+Or download the zip from [Releases](https://github.com/Rye-Jenkins/Flick/releases), move Flick.app to Applications and open it. Flick isn't notarized, so the first time macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway**.
 
 On first launch Flick opens its Settings, which lists each permission with a **Fix** button:
 
